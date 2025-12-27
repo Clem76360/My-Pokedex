@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div id="particles-js"></div>
+        <div class="header-content">
+            <img src="banner.png" alt="Pokédex Banner" class="main-banner">
+        </div>
+    </header>
+
+    <div class="stats-bar">
+        Pokémon total possédés : <span id="owned-count">0</span> / 1025
+    </div>
+
+    <div class="gen-stats-bar" id="gen-stats-display">
+        Génération actuelle : <span>0</span> / 0 (0%)
+    </div>
+
+    <nav class="gen-bar" id="gen-filters"></nav>
+
+    <canvas id="snow-canvas"></canvas>
+
+    <main id="pokedex-grid"></main>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
